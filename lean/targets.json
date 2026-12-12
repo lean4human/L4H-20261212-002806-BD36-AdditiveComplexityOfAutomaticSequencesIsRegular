@@ -24,6 +24,30 @@
           "value": "本猜想考察无限词在给定基数下的自动性，能否保证不同因子和的计数序列在同一基数下的核生成一个有限生成的整数模。"
         }
       },
+      "review": {
+        "boundary_cases": "Length zero produces the singleton set containing the empty sum. Exponent zero and remainder zero give the original sequence. Base two and maximum one are admitted.",
+        "correspondence": {
+          "conclusion": "The integer span of the kernel of the natural-length additive-complexity sequence in that same base is finitely generated.",
+          "correspondence": "Finite indices give the numeric letters, the range of finite sums gives the additive classes, and the same kernel construction feeds the input finiteness and output span predicates.",
+          "definitions": "Definitions One and Three identify classes of equal-length factors with equal letter sum. Section Two defines contiguous factors, the kernel, automaticity and regularity.",
+          "hypotheses": "Choose every integer base at least two, every alphabet maximum at least one and every infinite word over the associated numerical alphabet whose kernel in the chosen base is finite.",
+          "reviewer": "site-review-Bzrmdk17JaupKa7oZ9dM1a38pX1aEcyIIeAzepv-zQk",
+          "scope": "The target covers the whole of Conjecture Four. Theorems Ten and Fifteen supply special cases under additional conditions. Question Thirty-One instead concerns valuations preserving abelian complexity.",
+          "source_statement": "Conjecture Four in the first preprint asserts regularity of the additive complexity of an automatic sequence in the same integer base."
+        },
+        "dependencies": "The original conjecture and additive definitions are in the introduction. Kernel characterizations and factor conventions are in Section Two. The fixed target imports Mathlib for the set and module operations.",
+        "domains": "The base and alphabet maximum are natural numbers subject to the stated lower bounds. All starts and lengths are natural numbers, letter values are finite indices and output values are integers.",
+        "evidence": {
+          "audit_sha256": "75cec7fa6b604094f6369c4e69d7d53022aabf5aa666c52ae68f6de691ace7b3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ba82bcacd2741df652f42c0019c35157cbd63d62ee1f18b7bda8897a46caf777"
+        },
+        "nonvacuity": "A zero-valued constant word has finite kernel for every admitted base and alphabet. At every natural length the factor at start zero exists.",
+        "preparer": "site-publication-5c1988fc08c79befe10749bdfe910f68eb946273",
+        "reviewer": "site-review-Bzrmdk17JaupKa7oZ9dM1a38pX1aEcyIIeAzepv-zQk",
+        "source_sha256": "c01bd4801a9822ca4df4b7ee026e58cae0101f3fc62ac528fbdaafe1817ea340",
+        "target_digest": "db815df0f5751bb8da7eaf1bf7accbb0afc5896ee764f8738add53e4262c746e"
+      },
       "source": {
         "authors": [
           "Pierre Popoli",
@@ -36,7 +60,7 @@
         "revision": "5c1988fc08c79befe10749bdfe910f68eb946273",
         "sha256": "c01bd4801a9822ca4df4b7ee026e58cae0101f3fc62ac528fbdaafe1817ea340"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "db815df0f5751bb8da7eaf1bf7accbb0afc5896ee764f8738add53e4262c746e"
     }
   }

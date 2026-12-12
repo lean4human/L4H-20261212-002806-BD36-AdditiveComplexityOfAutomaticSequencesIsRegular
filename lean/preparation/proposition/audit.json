@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Base two and an alphabet maximum of one are allowed, and the chosen word may omit any of the symbols in its ambient alphabet.",
+      "clause": "base-alphabet-and-word",
+      "conclusion": "Each admissible automatic word must have a regular additive-complexity sequence in the same base that was universally chosen for the word.",
+      "definitions": "The natural-number value of a finite index in the successor of the alphabet maximum gives exactly one letter from zero through that maximum.",
+      "dependencies": "Definitions One and Three specify the numerical alphabet. Section Two supplies zero-based indexing and the integer base convention.",
+      "hypotheses": "The lower bounds two and one are the two arrow premises on the base and maximum. The finite-kernel requirement is the later premise about the chosen word.",
+      "nonvacuity": "The constant word with value zero is available for every permitted alphabet. All its kernel subsequences are that same word in every permitted base.",
+      "quantifiers": "The proposition universally chooses the base, then the alphabet maximum, then every infinite word with values in the resulting alphabet.",
+      "scope_and_credit": "This is the universal formulation of Conjecture Four proposed by Popoli, Shallit and Stipulanti in the introduction of the first preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length zero the range of offsets is empty, every start contributes sum zero, and the set of sums has cardinality one.",
+      "clause": "additive-complexity",
+      "conclusion": "The natural cardinality of the finite set of attained sums, embedded in the integers, is exactly the additive-complexity value at that length.",
+      "definitions": "For a fixed length, two factors are additively equivalent exactly when their letter sums agree. The image identifies each equivalence class with its sum.",
+      "dependencies": "Definitions One and Three identify the equivalence classes to count. Section Two defines contiguous factors and explicitly includes the empty word.",
+      "hypotheses": "The values are the natural indices of the input letters, each bounded by the alphabet maximum. Thus every sum lies between zero and length times that maximum.",
+      "nonvacuity": "A factor starting at zero exists for every natural length because the word is a total function on the naturals. The image of sums is always nonempty.",
+      "quantifiers": "For every natural factor length the image ranges over every natural starting position, and the offsets range from zero up to but excluding that length.",
+      "scope_and_credit": "The authors count additive classes of actual factors of the chosen word. The natural values of the finite indices implement the original numeric letter weights.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero admits remainder zero and recovers the original sequence. The strict bound excludes the base power itself as a remainder.",
+      "clause": "kernel",
+      "conclusion": "The range yields the exact set of kernel subsequences. The same construction serves the word with letter values and the complexity sequence with integer values.",
+      "definitions": "The subtype combines the two natural indices with the strict bound on the remainder. The subsequence evaluates at the base power times the index plus the remainder.",
+      "dependencies": "The construction directly uses the integer-base kernel characterization that Section Two gives on printed page four.",
+      "hypotheses": "The base has already been restricted to at least two. The remainder is nonnegative by its type and strictly below the corresponding base power by the subtype.",
+      "nonvacuity": "The exponent-zero and remainder-zero pair is admissible for each allowed base. Every such kernel contains at least the original sequence.",
+      "quantifiers": "The range runs over every pair of natural exponent and natural remainder satisfying the upper bound. Each subsequence is defined at every natural index.",
+      "scope_and_credit": "The preprint recalls the standard kernel definition with its reference Three. The local polymorphic construction lets both sides use the same base.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A constant word has a singleton kernel, including its exponent-zero subsequence. The conjecture accepts that word whenever its constant value belongs to the alphabet.",
+      "clause": "automaticity",
+      "conclusion": "Finite kernel of the input word is the premise of the regularity implication. The consequent concerns the integer span of the output kernel.",
+      "definitions": "Finiteness here is finiteness of the set of whole kernel subsequences. Section Two states that this is equivalent to automaticity in the integer base.",
+      "dependencies": "Section Two on printed page four gives both directions of the automaticity characterization. The Lean implication uses the finite-kernel predicate directly.",
+      "hypotheses": "The input word must have finite kernel. The allowed finite alphabet fixes the word values but supplies no extra requirement of bounded additive complexity or prefix synchronization.",
+      "nonvacuity": "A constant zero word is automatic because every kernel subsequence is constant zero, so the finiteness premise is attainable in every allowed base.",
+      "quantifiers": "For each chosen base, alphabet maximum and word, the implication uses finiteness of the kernel of that particular word.",
+      "scope_and_credit": "The automaticity hypothesis is part of the three authors’ Conjecture Four. Theorem Ten adds hypotheses for its distinct automaticity conclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sequence includes its zero-length entry. An output kernel indexed by exponent zero and remainder zero contains the complexity sequence itself.",
+      "clause": "regularity",
+      "conclusion": "The Lean predicate requires finite generation of the integer module spanned by the output kernel. Its direction is the positive conclusion of Conjecture Four.",
+      "definitions": "The integer span of the kernel is the module generated by those subsequences inside the space of integer-valued sequences. Its finite generation is the regularity predicate.",
+      "dependencies": "Section Two gives the equivalence with the integer-module condition. The fixed target uses Mathlib span and finite generation on integer-valued functions.",
+      "hypotheses": "The output values are ordinary cardinalities viewed in the integers. The implication uses the finite-kernel input hypothesis in the base used to form the output kernel.",
+      "nonvacuity": "For the constant zero input, the set of sums is a singleton at every length, so the output has a singleton kernel and its span is generated by one sequence.",
+      "quantifiers": "The conclusion concerns the complete complexity sequence, evaluated at all natural lengths, for every word satisfying the stated input automaticity condition.",
+      "scope_and_credit": "The general regularity claim is Conjecture Four by Popoli, Shallit and Stipulanti. Theorems Ten and Fifteen in the paper establish results for restricted classes.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ba82bcacd2741df652f42c0019c35157cbd63d62ee1f18b7bda8897a46caf777",
+  "repository": "lean4human/L4H-20261212-002806-BD36-AdditiveComplexityOfAutomaticSequencesIsRegular",
+  "reviewer_operation": "site-review-Bzrmdk17JaupKa7oZ9dM1a38pX1aEcyIIeAzepv-zQk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete assertion on printed page two is read with Definitions One and Three and the conventions and kernel characterizations on pages three and four. The frozen manuscript and target cover every base, alphabet maximum, automatic word and natural factor length, with the letters as weights and finite generation in the same base as the conclusion. The paper identifies additional hypotheses for the results in Theorems Ten and Fifteen, and states the valuation question separately.",
+  "source_digest": "c01bd4801a9822ca4df4b7ee026e58cae0101f3fc62ac528fbdaafe1817ea340",
+  "target_id": "proposition"
+}
