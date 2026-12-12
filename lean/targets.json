@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-002806-BD36-AdditiveComplexityOfAutomaticSequencesIsRegular",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For an infinite word $x=(x(i))_{i\\ge 0}$ over the numerical alphabet $\\{0,1,\\ldots,\\ell\\}$, define its additive complexity by\n\\[\n\\rho_x^{\\mathrm{add}}(n)\n=\n\\left|\\left\\{\\sum_{j=0}^{n-1}x(i+j)\\;\\middle|\\; i\\in\\mathbb N\\right\\}\\right|\n\\qquad (n\\in\\mathbb N).\n\\]\nThis counts the distinct sums of all contiguous length-$n$ factors, with the empty factor contributing the single sum zero at $n=0$.\n\nFor every integer $k\\ge 2$, every integer $\\ell\\ge 1$, and every $k$-automatic word $x$ over $\\{0,1,\\ldots,\\ell\\}$, prove or disprove that $\\rho_x^{\\mathrm{add}}$ is $k$-regular.",
+          "title": "Popoli–Shallit–Stipulanti Conjecture Four on the regularity of additive complexity of automatic sequences",
+          "value": "The conjecture asks whether base automaticity controls the entire sequence of counts of distinct factor sums through a finitely generated integer module in the same base."
+        },
+        "zh": {
+          "statement": "设 $x=(x(i))_{i\\ge 0}$ 是数值字母表 $\\{0,1,\\ldots,\\ell\\}$ 上的无限词。它的加法复杂度定义为\n\\[\n\\rho_x^{\\mathrm{add}}(n)\n=\n\\left|\\left\\{\\sum_{j=0}^{n-1}x(i+j)\\;\\middle|\\;i\\in\\mathbb N\\right\\}\\right|\n\\qquad (n\\in\\mathbb N).\n\\]\n它计数所有长度为 $n$ 的连续因子所能取到的不同字母和。$n=0$ 时，空因子的和为零，因此只有一个不同的和。\n\n对任意整数 $k\\ge 2$、任意整数 $\\ell\\ge 1$ 以及 $\\{0,1,\\ldots,\\ell\\}$ 上任意 $k$-自动无限词 $x$，证明或否证 $\\rho_x^{\\mathrm{add}}$ 是 $k$-正则序列。",
+          "title": "波波利、沙利特与斯蒂普兰蒂关于自动序列加法复杂度正则性的猜想四",
+          "value": "本猜想考察无限词在给定基数下的自动性，能否保证不同因子和的计数序列在同一基数下的核生成一个有限生成的整数模。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Pierre Popoli",
+          "Jeffrey Shallit",
+          "Manon Stipulanti"
+        ],
+        "locator": "Introduction, Conjecture Four on printed page two. 引言第二页，猜想四。",
+        "path": "README.md",
+        "prior_credit": "Popoli, Shallit and Stipulanti posed the conjecture. Their Theorem Ten proves automaticity under extra hypotheses of bounded additive complexity and synchronized prefix Parikh vectors in an additive numeration system. Their Theorem Fifteen treats fixed points of Parikh-collinear morphisms. 猜想由上述三位作者提出。同篇定理十在加法计数系统中、加法复杂度有界且前缀帕里克向量同步的额外条件下证明了自动性。定理十五处理帕里克共线态射的不动点。",
+        "revision": "5c1988fc08c79befe10749bdfe910f68eb946273",
+        "sha256": "c01bd4801a9822ca4df4b7ee026e58cae0101f3fc62ac528fbdaafe1817ea340"
+      },
+      "state": "preparing",
+      "target_digest": "db815df0f5751bb8da7eaf1bf7accbb0afc5896ee764f8738add53e4262c746e"
+    }
+  }
 }
